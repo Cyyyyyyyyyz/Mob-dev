@@ -1,0 +1,942 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F2F2F2"
+        tools:context=".CartActivity">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/scrollContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:clipToPadding="false">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="50dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cartTitleCard"
+                    android:layout_width="0dp"
+                    android:layout_height="190dp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="134dp"
+                    android:layout_marginEnd="20dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="34dp"
+                    app:cardElevation="6dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="bottom|center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="30dp"
+                        android:paddingEnd="30dp"
+                        android:paddingBottom="24dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="206dp"
+                            android:paddingTop="100dp"
+                            android:text="SHOPPING CART"
+                            android:textColor="#303238"
+                            android:textSize="24sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+
+                            android:id="@+id/txtCartCountPill"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/cart_count_pill"
+                            android:gravity="center"
+                            android:text="(0 item inside the chart)"
+                            android:textColor="#C4C4C4"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/btnEditCartTop"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="18dp"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:foreground="?attr/selectableItemBackground"
+                            android:text="Edit"
+                            android:textColor="#333333"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/galleryCartCard"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="32dp"
+                    android:layout_marginEnd="20dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="34dp"
+                    app:cardElevation="6dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/cartTitleCard">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingStart="22dp"
+                        android:paddingTop="28dp"
+                        android:paddingEnd="22dp"
+                        android:paddingBottom="22dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/bagGalleryAll"
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/ic_bag_empty" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="12dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/cart_title_pill"
+                                android:text="GALLERY OF ABSTRACTS EDITION"
+                                android:textColor="#303238"
+                                android:textSize="19sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/btnEditGallery"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="12dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackground"
+                                android:text="Edit"
+                                android:textColor="#8E8E8E"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/cardWaterLilies"
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:layout_marginTop="18dp"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:foreground="?attr/selectableItemBackground"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/bagWaterLilies"
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/ic_bag_empty" />
+
+                            <FrameLayout
+                                android:layout_width="170dp"
+                                android:layout_height="150dp"
+                                >
+
+                                <ImageView
+                                    android:layout_width="170dp"
+                                    android:layout_height="145dp"
+                                    android:contentDescription="Claude Monet Water Lilies"
+                                    android:elevation="2dp"
+                                    android:padding="6dp"
+                                    android:scaleType="fitCenter"
+                                    android:src="@drawable/dashboard_chart_shop_waterlilies" />
+                            </FrameLayout>
+
+                            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="14dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="vertical">
+                                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CLAUDE MONET&#10;-WATER LILIES" android:textColor="#8D8D8D" android:textSize="15sp" android:textStyle="bold" />
+                                <LinearLayout android:id="@+id/qtyWaterLilies" android:layout_width="78dp" android:layout_height="24dp" android:layout_marginTop="20dp" android:background="@drawable/cart_quantity_bg" android:gravity="center" android:orientation="horizontal">
+                                    <ImageButton android:id="@+id/btnMinusWaterLilies" android:layout_width="22dp" android:layout_height="22dp" android:background="@android:color/transparent" android:padding="2dp" android:src="@drawable/ic_minus_circle" />
+                                    <TextView android:id="@+id/txtQtyWaterLilies" android:layout_width="26dp" android:layout_height="wrap_content" android:gravity="center" android:text="0" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold" />
+                                    <ImageButton android:id="@+id/btnPlusWaterLilies" android:layout_width="22dp" android:layout_height="22dp" android:background="@android:color/transparent" android:padding="2dp" android:src="@drawable/ic_plus_circle" />
+                                </LinearLayout>
+                                <TextView android:id="@+id/txtPriceWaterLilies" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="₱ 350.67" android:textColor="#8D8D8D" android:textSize="17sp" android:textStyle="bold" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <TextView android:id="@+id/btnEditWaterLilies" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end" android:layout_marginEnd="18dp" android:text="Edit" android:textColor="#8E8E8E" android:textSize="16sp" android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:id="@+id/cardWeepingWoman"
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:layout_marginTop="12dp"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:foreground="?attr/selectableItemBackground"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/bagWeepingWoman"
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/ic_bag_empty" />
+                            <FrameLayout
+                                android:layout_width="170dp"
+                                android:layout_height="150dp"
+                                >
+
+                                <ImageView
+                                    android:layout_width="170dp"
+                                    android:layout_height="149dp"
+                                    android:contentDescription="Pablo Picasso The Weeping Woman"
+                                    android:elevation="2dp"
+                                    android:padding="6dp"
+                                    android:scaleType="fitCenter"
+                                    android:src="@drawable/dashboard_chart_weepingwoman" />
+                            </FrameLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="14dp"
+                                android:layout_weight="1"
+                                android:gravity="center_vertical"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="PABLO PICASSO&#10;-THE WEEPING WOMAN"
+                                    android:textColor="#8D8D8D"
+                                    android:textSize="15sp"
+                                    android:textStyle="bold" />
+
+                                <LinearLayout
+                                    android:id="@+id/qtyWeepingWoman"
+                                    android:layout_width="78dp"
+                                    android:layout_height="24dp"
+                                    android:layout_marginTop="20dp"
+                                    android:background="@drawable/cart_quantity_bg"
+                                    android:gravity="center"
+                                    android:orientation="horizontal">
+
+                                    <ImageButton
+                                        android:id="@+id/btnMinusWeepingWoman"
+                                        android:layout_width="22dp"
+                                        android:layout_height="22dp"
+                                        android:background="@android:color/transparent"
+                                        android:padding="2dp"
+                                        android:src="@drawable/ic_minus_circle" />
+
+                                    <TextView
+                                        android:id="@+id/txtQtyWeepingWoman"
+                                        android:layout_width="26dp"
+                                        android:layout_height="wrap_content"
+                                        android:gravity="center"
+                                        android:text="0"
+                                        android:textColor="#FFFFFF"
+                                        android:textSize="14sp"
+                                        android:textStyle="bold" />
+
+                                    <ImageButton
+                                        android:id="@+id/btnPlusWeepingWoman"
+                                        android:layout_width="22dp"
+                                        android:layout_height="22dp"
+                                        android:background="@android:color/transparent"
+                                        android:padding="2dp"
+                                        android:src="@drawable/ic_plus_circle" />
+
+
+                                </LinearLayout>
+                                <TextView
+                                    android:id="@+id/txtPriceWeepingWoman"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="20dp"
+                                    android:text="₱ 350.67"
+                                    android:textColor="#8D8D8D"
+                                    android:textSize="17sp"
+                                    android:textStyle="bold" />
+
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <TextView android:id="@+id/btnEditWeepingWoman" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end" android:layout_marginEnd="18dp" android:text="Edit" android:textColor="#8E8E8E" android:textSize="16sp" android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:id="@+id/cardStarryNight"
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:layout_marginTop="12dp"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:foreground="?attr/selectableItemBackground"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/bagStarryNight"
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/ic_bag_empty" />
+
+
+                            <FrameLayout
+                                android:layout_width="170dp"
+                                android:layout_height="150dp">
+                                <ImageView
+                                    android:layout_width="170dp"
+                                    android:layout_height="149dp"
+                                    android:elevation="2dp"
+                                    android:padding="6dp"
+                                    android:scaleType="fitCenter"
+                                    android:contentDescription="Vincent Van Gogh Starry Night"
+                                    android:src="@drawable/dashboard_chart_shop_starrynight" />
+                            </FrameLayout>
+
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="14dp"
+                                android:layout_weight="1"
+                                android:gravity="center_vertical"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="VINCENT VAN GOGH&#10;-STARRY NIGHT"
+                                    android:textColor="#8D8D8D"
+                                    android:textSize="15sp"
+                                    android:textStyle="bold" />
+
+                                <LinearLayout
+                                    android:id="@+id/qtyStarryNight"
+                                    android:layout_width="78dp"
+                                    android:layout_height="24dp"
+                                    android:layout_marginTop="20dp"
+                                    android:background="@drawable/cart_quantity_bg"
+                                    android:gravity="center"
+                                    android:orientation="horizontal">
+
+
+                                    <ImageButton
+                                        android:id="@+id/btnMinusStarryNight"
+                                        android:layout_width="22dp"
+                                        android:layout_height="22dp"
+                                        android:background="@android:color/transparent"
+                                        android:padding="2dp"
+                                        android:src="@drawable/ic_minus_circle" />
+
+
+                                    <TextView
+                                        android:id="@+id/txtQtyStarryNight"
+                                        android:layout_width="26dp"
+                                        android:layout_height="wrap_content"
+                                        android:gravity="center"
+                                        android:text="0"
+                                        android:textColor="#FFFFFF"
+                                        android:textSize="14sp"
+                                        android:textStyle="bold" />
+
+                                    <ImageButton
+                                        android:id="@+id/btnPlusStarryNight"
+                                        android:layout_width="22dp"
+                                        android:layout_height="22dp"
+                                        android:background="@android:color/transparent"
+                                        android:padding="2dp"
+                                        android:src="@drawable/ic_plus_circle" />
+
+
+                                </LinearLayout>
+                                <TextView android:id="@+id/txtPriceStarryNight" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="₱ 350.67" android:textColor="#8D8D8D" android:textSize="17sp" android:textStyle="bold" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="24dp" android:background="#BDBDBD" />
+
+                        <LinearLayout android:id="@+id/rowVoucher" android:layout_width="match_parent" android:layout_height="48dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal">
+                            <ImageView android:layout_width="48dp" android:layout_height="34dp" android:src="@drawable/ic_voucher_cart" />
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:text="Add shop voucher code" android:textColor="#8D8D8D" android:textSize="16sp" android:textStyle="bold" />
+                            <ImageView android:layout_width="30dp" android:layout_height="30dp" android:src="@drawable/ic_arrow_right_gray" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/gamingCartCard"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="28dp"
+                    android:layout_marginEnd="20dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="34dp"
+                    app:cardElevation="6dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/galleryCartCard">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingStart="22dp"
+                        android:paddingTop="28dp"
+                        android:paddingEnd="22dp"
+                        android:paddingBottom="32dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/bagGamingAll"
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/ic_bag_empty" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="22dp"
+                                android:background="@drawable/cart_title_pill"
+                                android:text="GAMING EDITION"
+                                android:textColor="#303238"
+                                android:textSize="21sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/cardHeadset"
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:layout_marginTop="18dp"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:foreground="?attr/selectableItemBackground"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/bagHeadset"
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/ic_bag_empty" />
+
+                            <FrameLayout
+                                android:layout_width="170dp"
+                                android:layout_height="150dp">
+
+                                <ImageView
+                                    android:layout_width="170dp"
+                                    android:layout_height="145dp"
+                                    android:contentDescription="PixelPulse Aether Pro Headset"
+                                    android:elevation="2dp"
+                                    android:padding="6dp"
+                                    android:scaleType="fitCenter"
+                                    android:src="@drawable/product_headset_front" />
+                            </FrameLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="14dp"
+                                android:layout_weight="1"
+                                android:gravity="center_vertical"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="PIXELPULSE&#10;AETHER PRO"
+                                    android:textColor="#8D8D8D"
+                                    android:textSize="15sp"
+                                    android:textStyle="bold" />
+
+                                <LinearLayout
+                                    android:id="@+id/qtyHeadset"
+                                    android:layout_width="78dp"
+                                    android:layout_height="24dp"
+                                    android:layout_marginTop="20dp"
+                                    android:background="@drawable/cart_quantity_bg"
+                                    android:gravity="center"
+                                    android:orientation="horizontal">
+
+                                    <ImageButton
+                                        android:id="@+id/btnMinusHeadset"
+                                        android:layout_width="22dp"
+                                        android:layout_height="22dp"
+                                        android:background="@android:color/transparent"
+                                        android:padding="2dp"
+                                        android:src="@drawable/ic_minus_circle" />
+
+                                    <TextView
+                                        android:id="@+id/txtQtyHeadset"
+                                        android:layout_width="26dp"
+                                        android:layout_height="wrap_content"
+                                        android:gravity="center"
+                                        android:text="0"
+                                        android:textColor="#FFFFFF"
+                                        android:textSize="14sp"
+                                        android:textStyle="bold" />
+
+                                    <ImageButton
+                                        android:id="@+id/btnPlusHeadset"
+                                        android:layout_width="22dp"
+                                        android:layout_height="22dp"
+                                        android:background="@android:color/transparent"
+                                        android:padding="2dp"
+                                        android:src="@drawable/ic_plus_circle" />
+                                </LinearLayout>
+
+                                <TextView
+                                    android:id="@+id/txtPriceHeadset"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="20dp"
+                                    android:text="₱ 2,150.00"
+                                    android:textColor="#8D8D8D"
+                                    android:textSize="17sp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/btnEditHeadset"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:layout_marginEnd="18dp"
+                            android:text="Edit"
+                            android:textColor="#8E8E8E"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:id="@+id/cardKeyboard"
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:layout_marginTop="12dp"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:foreground="?attr/selectableItemBackground"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/bagKeyboard"
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/ic_bag_empty" />
+
+                            <FrameLayout
+                                android:layout_width="170dp"
+                                android:layout_height="150dp">
+
+                                <ImageView
+                                    android:layout_width="170dp"
+                                    android:layout_height="145dp"
+                                    android:contentDescription="PixelPulse Velocity 8k Keyboard"
+                                    android:elevation="2dp"
+                                    android:padding="6dp"
+                                    android:scaleType="fitCenter"
+                                    android:src="@drawable/product_keyboard_full" />
+                            </FrameLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="14dp"
+                                android:layout_weight="1"
+                                android:gravity="center_vertical"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="PIXELPULSE&#10;VELOCITY 8K"
+                                    android:textColor="#8D8D8D"
+                                    android:textSize="15sp"
+                                    android:textStyle="bold" />
+
+                                <LinearLayout
+                                    android:id="@+id/qtyKeyboard"
+                                    android:layout_width="78dp"
+                                    android:layout_height="24dp"
+                                    android:layout_marginTop="20dp"
+                                    android:background="@drawable/cart_quantity_bg"
+                                    android:gravity="center"
+                                    android:orientation="horizontal">
+
+                                    <ImageButton
+                                        android:id="@+id/btnMinusKeyboard"
+                                        android:layout_width="22dp"
+                                        android:layout_height="22dp"
+                                        android:background="@android:color/transparent"
+                                        android:padding="2dp"
+                                        android:src="@drawable/ic_minus_circle" />
+
+                                    <TextView
+                                        android:id="@+id/txtQtyKeyboard"
+                                        android:layout_width="26dp"
+                                        android:layout_height="wrap_content"
+                                        android:gravity="center"
+                                        android:text="0"
+                                        android:textColor="#FFFFFF"
+                                        android:textSize="14sp"
+                                        android:textStyle="bold" />
+
+                                    <ImageButton
+                                        android:id="@+id/btnPlusKeyboard"
+                                        android:layout_width="22dp"
+                                        android:layout_height="22dp"
+                                        android:background="@android:color/transparent"
+                                        android:padding="2dp"
+                                        android:src="@drawable/ic_plus_circle" />
+                                </LinearLayout>
+
+                                <TextView
+                                    android:id="@+id/txtPriceKeyboard"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="20dp"
+                                    android:text="₱ 4,500.00"
+                                    android:textColor="#8D8D8D"
+                                    android:textSize="17sp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/btnEditKeyboard"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:layout_marginEnd="18dp"
+                            android:text="Edit"
+                            android:textColor="#8E8E8E"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:id="@+id/cardMouse"
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:layout_marginTop="12dp"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:foreground="?attr/selectableItemBackground"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/bagMouse"
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless"
+                                android:src="@drawable/ic_bag_empty" />
+
+                            <FrameLayout
+                                android:layout_width="170dp"
+                                android:layout_height="150dp">
+
+                                <ImageView
+                                    android:layout_width="170dp"
+                                    android:layout_height="145dp"
+                                    android:contentDescription="PixelPulse Momentum SL 8k Mouse"
+                                    android:elevation="2dp"
+                                    android:padding="6dp"
+                                    android:scaleType="fitCenter"
+                                    android:src="@drawable/product_mouse_top" />
+                            </FrameLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="14dp"
+                                android:layout_weight="1"
+                                android:gravity="center_vertical"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="PIXELPULSE&#10;MOMENTUM SL 8K"
+                                    android:textColor="#8D8D8D"
+                                    android:textSize="15sp"
+                                    android:textStyle="bold" />
+
+                                <LinearLayout
+                                    android:id="@+id/qtyMouse"
+                                    android:layout_width="78dp"
+                                    android:layout_height="24dp"
+                                    android:layout_marginTop="20dp"
+                                    android:background="@drawable/cart_quantity_bg"
+                                    android:gravity="center"
+                                    android:orientation="horizontal">
+
+                                    <ImageButton
+                                        android:id="@+id/btnMinusMouse"
+                                        android:layout_width="22dp"
+                                        android:layout_height="22dp"
+                                        android:background="@android:color/transparent"
+                                        android:padding="2dp"
+                                        android:src="@drawable/ic_minus_circle" />
+
+                                    <TextView
+                                        android:id="@+id/txtQtyMouse"
+                                        android:layout_width="26dp"
+                                        android:layout_height="wrap_content"
+                                        android:gravity="center"
+                                        android:text="0"
+                                        android:textColor="#FFFFFF"
+                                        android:textSize="14sp"
+                                        android:textStyle="bold" />
+
+                                    <ImageButton
+                                        android:id="@+id/btnPlusMouse"
+                                        android:layout_width="22dp"
+                                        android:layout_height="22dp"
+                                        android:background="@android:color/transparent"
+                                        android:padding="2dp"
+                                        android:src="@drawable/ic_plus_circle" />
+                                </LinearLayout>
+
+                                <TextView
+                                    android:id="@+id/txtPriceMouse"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="20dp"
+                                    android:text="₱ 3,800.00"
+                                    android:textColor="#8D8D8D"
+                                    android:textSize="17sp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/btnEditMouse"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:layout_marginEnd="18dp"
+                            android:text="Edit"
+                            android:textColor="#8E8E8E"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginTop="24dp"
+                            android:background="#BDBDBD" />
+
+                        <LinearLayout
+                            android:id="@+id/row2Voucher"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:foreground="?attr/selectableItemBackground"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:layout_width="48dp"
+                                android:layout_height="34dp"
+                                android:src="@drawable/ic_voucher_cart" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="12dp"
+                                android:layout_weight="1"
+                                android:text="Add shop voucher code"
+                                android:textColor="#8D8D8D"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <ImageView
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/ic_arrow_right_gray" />
+
+
+                        </LinearLayout>
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:id="@+id/checkoutBar"
+                            android:layout_width="match_parent"
+                            android:layout_height="96dp"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginTop="28dp"
+                            android:layout_marginEnd="20dp"
+                            app:cardBackgroundColor="#FFFFFF"
+                            app:cardCornerRadius="34dp"
+                            app:cardElevation="6dp"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/gamingCartCard">
+
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="30dp" android:paddingEnd="28dp">
+                                <ImageView android:id="@+id/bagSelectAll" android:layout_width="28dp" android:layout_height="28dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_bag_empty" />
+                                <TextView android:id="@+id/txtSelectAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="18dp" android:text="All" android:textColor="#8D8D8D" android:textSize="17sp" android:textStyle="bold" />
+                                <TextView android:id="@+id/txtCartTotal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="20dp" android:layout_weight="1" android:gravity="end" android:text="₱ 0.00" android:textColor="#8D8D8D" android:textSize="17sp" android:textStyle="bold" />
+                                <TextView android:id="@+id/btnCheckout" android:layout_width="wrap_content" android:layout_height="48dp" android:layout_marginStart="22dp" android:background="@drawable/cart_checkout_button_bg" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground" android:gravity="center" android:minWidth="164dp" android:text="CHECK OUT (0)" android:textColor="#7B7B7B" android:textSize="16sp" android:textStyle="bold" />
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/headerLayout"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:background="#191B1D"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="24dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_arrow_left"
+                app:tint="#FFFFFF"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginBottom="20dp"
+                android:baselineAligned="false"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
+
+                <ImageView
+                    android:id="@+id/btnProfile"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_profile"
+                    app:tint="#FFFFFF" />
+
+                <TextView
+                    android:id="@+id/btnShop"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="14dp"
+                    android:gravity="center_vertical"
+                    android:text="Shop"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="20dp"
+                android:baselineAligned="false"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <ImageView
+                    android:id="@+id/btnCart"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_cart"
+                    app:tint="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/btnPhone"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_marginStart="18dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_phone"
+                    app:tint="#FFFFFF" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="210dp"
+            android:layout_height="210dp"
+            android:layout_marginTop="20dp"
+            android:elevation="20dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logo_moment_pulse"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>

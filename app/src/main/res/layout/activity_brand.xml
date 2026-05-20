@@ -1,0 +1,271 @@
+<?xml version='1.0' encoding='utf-8'?>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F0F0F0"
+        tools:context=".BrandActivity">
+
+        <!-- Scrollable content -->
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:clipToPadding="false">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Spacer to push content below the fixed header (~160dp: 16+90+10+32+18) -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="160dp"
+                    android:background="#191B1D" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/aboutCard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="18dp"
+                    android:layout_marginEnd="18dp"
+                    android:layout_marginTop="-24dp"
+                    android:layout_marginBottom="32dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="24dp"
+                    app:cardElevation="8dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingStart="24dp"
+                        android:paddingEnd="24dp"
+                        android:paddingTop="28dp"
+                        android:paddingBottom="40dp">
+
+                        <!-- Accent divider line -->
+                        <View
+                            android:layout_width="40dp"
+                            android:layout_height="3dp"
+                            android:layout_gravity="center_horizontal"
+                            android:background="#191B1D"
+                            android:layout_marginBottom="20dp" />
+
+                        <!-- ABOUT US section -->
+                        <TextView
+                            android:id="@+id/txtAboutLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/about_us_label"
+                            android:textColor="#AAAAAA"
+                            android:textSize="11sp"
+                            android:letterSpacing="0.18"
+                            android:textAllCaps="true"
+                            android:layout_marginBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/txtAboutTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/about_us_title"
+                            android:textColor="#191B1D"
+                            android:textSize="22sp"
+                            android:textStyle="bold"
+                            android:lineSpacingExtra="2dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <TextView
+                            android:id="@+id/txtAboutBody"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/about_us_body"
+                            android:textColor="#444444"
+                            android:textSize="14sp"
+                            android:lineSpacingExtra="5dp"
+                            android:layout_marginBottom="28dp" />
+
+                        <!-- Thin separator -->
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:background="#EEEEEE"
+                            android:layout_marginBottom="28dp" />
+
+                        <!-- OUR STORY section -->
+                        <TextView
+                            android:id="@+id/txtStoryLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/our_story_label"
+                            android:textColor="#AAAAAA"
+                            android:textSize="11sp"
+                            android:letterSpacing="0.18"
+                            android:textAllCaps="true"
+                            android:layout_marginBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/txtStoryTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/our_story_title"
+                            android:textColor="#191B1D"
+                            android:textSize="22sp"
+                            android:textStyle="bold"
+                            android:lineSpacingExtra="2dp"
+                            android:layout_marginBottom="12dp" />
+
+                        <TextView
+                            android:id="@+id/txtStoryBody"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/our_story_body"
+                            android:textColor="#444444"
+                            android:textSize="14sp"
+                            android:lineSpacingExtra="5dp"
+                            android:layout_marginBottom="28dp" />
+
+                        <!-- Closing accent line -->
+                        <View
+                            android:layout_width="40dp"
+                            android:layout_height="3dp"
+                            android:layout_gravity="center_horizontal"
+                            android:background="#191B1D" />
+
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <!-- Fixed dark header + nav (always on top) -->
+        <LinearLayout
+            android:id="@+id/headerLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#191B1D"
+            android:orientation="vertical"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp">
+
+            <!-- Logo centered at the top -->
+            <ImageView
+                android:id="@+id/logoImage"
+                android:layout_width="86dp"
+                android:layout_height="86dp"
+                android:layout_gravity="center_horizontal"
+                android:contentDescription="@string/cd_logo"
+                android:scaleType="fitCenter"
+                android:src="@drawable/logo_moment_pulse" />
+
+            <!-- Nav row: Shop/Collections on left, Brand/icons on right -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:layout_marginTop="10dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <!-- Left: Shop, Collections -->
+                <TextView
+                    android:id="@+id/btnShop"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:gravity="center"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:text="@string/nav_shop"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/btnCollections"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:gravity="center"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:text="@string/nav_collections"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- Spacer pushes right items to the end -->
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1" />
+
+                <!-- Right: Brand tab, profile, cart, phone -->
+                <TextView
+                    android:id="@+id/btnBrand"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:background="@drawable/brand_tab_selected"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:gravity="center"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:text="@string/nav_brand"
+                    android:textColor="#5B5B5B"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/btnProfile"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginStart="14dp"
+                    android:clickable="true"
+                    android:contentDescription="@string/cd_account"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_profile"
+                    app:tint="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/btnCart"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_marginStart="12dp"
+                    android:clickable="true"
+                    android:contentDescription="@string/cd_cart"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_cart"
+                    app:tint="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/btnPhone"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_marginStart="12dp"
+                    android:clickable="true"
+                    android:contentDescription="@string/cd_contact"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_phone"
+                    app:tint="#FFFFFF" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

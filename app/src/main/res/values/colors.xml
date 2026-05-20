@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_header">#121212</color>
+    <color name="white_card">#FFFFFF</color>
+    <color name="gray_text">#757575</color>
+    <color name="button_color">#121212</color>
+    <color name="input_bg">#F5F5F5</color>
+    <color name="btn_login">#555555</color>
+    <color name="btn_signup_border">#9FA8DA</color>
+</resources>

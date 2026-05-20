@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">PixelPulse</string>
+    <string name="slogan_text">Wear the Comfort.\nWield the gear.</string>
+
+    <!-- Add these entries to your res/values/strings.xml -->
+
+    <string name="about_us_label">About Us</string>
+    <string name="about_us_title">Seize the Style.\nPower the Experience.</string>
+    <string name="about_us_body">Located at the intersection of fashion and technology, MomentPulse redefines the modern gaming lifestyle through bold, effortless style and high-performance innovation. More than just a brand, MomentPulse challenges conventional trends by merging premium apparel with cutting-edge computer parts, creating a unique space for gamers and creators who live fully in the moment.</string>
+
+    <string name="our_story_label">Our Story</string>
+    <string name="our_story_title">Built for Those Who\nEmbrace Both.</string>
+    <string name="our_story_body">Driven by a passion for self-expression and performance, MomentPulse is built for individuals who embrace both style and power. Our products are designed to deliver comfort during long gaming sessions while ensuring top-tier tech performance for immersive experiences.\n\nWhether you\'re upgrading your setup or elevating your everyday look, MomentPulse offers a curated collection that reflects the energy, creativity, and identity of today\'s generation. Because at MomentPulse, it is more than what you wear or use — it is how you play, express, and own every moment.</string>
+
+    <string name="nav_shop">Shop</string>
+    <string name="nav_collections">Collections</string>
+    <string name="nav_brand">Brand</string>
+    <string name="cd_account">Account</string>
+    <string name="cd_cart">Cart</string>
+    <string name="cd_contact">Contact us</string>
+    <string name="cd_logo">MomentPulse logo</string>
+
+</resources>
+

@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F2"
+    tools:context=".CollectionsActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="50dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/productCollectionCard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="134dp"
+                android:layout_marginEnd="20dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="5dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingStart="14dp"
+                    android:paddingTop="74dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="36dp">
+
+                    <TextView
+                        android:id="@+id/txtAbstractTitle"
+                        style="@style/CartSectionTitle"
+                        android:paddingTop="74dp"
+                        android:text="GALLERY OF ABSTRACTS EDITION" />
+
+                    <ImageView
+                        android:id="@+id/imgStarryNight"
+                        style="@style/CartProductImage"
+                        android:layout_width="590dp"
+                        android:layout_height="320dp"
+                        android:layout_marginTop="8dp"
+                        android:adjustViewBounds="true"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:contentDescription="Vincent Van Gogh Starry Night"
+                        android:focusable="true"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/shop_starrynight" />
+
+                    <TextView
+                        android:id="@+id/labelStarryNight"
+                        style="@style/CartProductLabel"
+                        android:text="VINCENT VAN GOGH&#10;-STARRY NIGHT" />
+
+                    <ImageView
+                        android:id="@+id/imgWaterLilies"
+                        style="@style/CartProductImage"
+                        android:layout_width="590dp"
+                        android:layout_height="320dp"
+                        android:layout_marginTop="50dp"
+                        android:adjustViewBounds="true"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:contentDescription="Claude Monet Water Lilies"
+                        android:focusable="true"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/shop_waterliliess" />
+
+
+                    <TextView
+                        android:id="@+id/labelWaterLilies"
+                        style="@style/CartProductLabel"
+                        android:text="CLAUDE MONET&#10;-WATER LILIES" />
+
+                    <ImageView
+                        android:id="@+id/cardWeepingWoman"
+                        style="@style/CartProductImage"
+                        android:layout_width="590dp"
+                        android:layout_height="320dp"
+                        android:layout_marginTop="50dp"
+                        android:adjustViewBounds="true"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:contentDescription="Pablo Picasso The Weeping Woman"
+                        android:focusable="true"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/shop_weepingwoman" />
+
+
+
+                    <TextView
+                        android:id="@+id/labelWeepingWoman"
+                        style="@style/CartProductLabel"
+                        android:text="PABLO PICASSO&#10;-THE WEEPING WOMAN" />
+
+                    <View
+                        android:id="@+id/sectionDivider"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginStart="-5dp"
+                        android:layout_marginTop="33dp"
+                        android:layout_marginEnd="-5dp"
+                        android:background="#BDBDBD" />
+
+                    <TextView
+                        android:id="@+id/txtGamingTitle"
+                        style="@style/CartSectionTitle"
+                        android:layout_marginTop="24dp"
+                        android:text="GAMING EDITION" />
+
+                    <ImageView
+                        android:id="@+id/cardHeadset"
+                        style="@style/CartGamingImage"
+                        android:layout_width="390dp"
+                        android:layout_height="320dp"
+                        android:layout_marginTop="10dp"
+                        android:adjustViewBounds="true"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:contentDescription="Gaming Headset"
+                        android:focusable="true"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/product_headset_front" />
+
+                    <TextView
+                        android:id="@+id/labelHeadset"
+                        style="@style/CartSmallProductLabel"
+                        android:text="GAMING&#10;HEADSET" />
+
+                    <ImageView
+                        android:id="@+id/cardKeyboard"
+                        style="@style/CartGamingImage"
+                        android:layout_width="390dp"
+                        android:layout_height="320dp"
+                        android:layout_marginTop="10dp"
+                        android:adjustViewBounds="true"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:contentDescription="Mechanical Keyboard"
+                        android:focusable="true"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/product_keyboard_full" />
+
+
+                    <TextView
+                        android:id="@+id/labelKeyboard"
+                        style="@style/CartSmallProductLabel"
+                        android:text="MECHANICAL&#10;KEYBOARD" />
+
+                    <ImageView
+                        android:id="@+id/cardMouse"
+                        style="@style/CartGamingImage"
+                        android:layout_width="390dp"
+                        android:layout_height="320dp"
+                        android:layout_marginTop="10dp"
+                        android:adjustViewBounds="true"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:contentDescription="Gaming Mice"
+                        android:focusable="true"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/product_mouse_top" />
+
+
+                    <TextView
+                        android:id="@+id/labelMouse"
+                        style="@style/CartSmallProductLabel"
+                        android:text="GAMING MICE" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="0dp"
+        android:layout_height="140dp"
+        android:background="#191B1D"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="24dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_arrow_left"
+            app:tint="#FFFFFF"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginBottom="20dp"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <ImageView
+                android:id="@+id/btnProfile"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_profile"
+                app:tint="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/btnShop"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="14dp"
+                android:gravity="center_vertical"
+                android:text="Shop"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="20dp"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:id="@+id/btnCart"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_cart"
+                app:tint="#FFFFFF" />
+
+            <ImageView
+                android:id="@+id/btnPhone"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginStart="18dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_phone"
+                app:tint="#FFFFFF" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="210dp"
+        android:layout_height="210dp"
+        android:layout_marginTop="20dp"
+        android:elevation="20dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo_moment_pulse"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
